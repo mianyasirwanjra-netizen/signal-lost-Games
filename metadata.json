@@ -1,0 +1,6 @@
+{
+  "name": "Signal Lost",
+  "description": "A retro sci-fi circuit rotation puzzle game where an onboard AI reboots a drifting deep-space satellite before its battery reaches zero.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
